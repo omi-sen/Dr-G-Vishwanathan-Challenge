@@ -15,7 +15,6 @@ class Solution:
         
         result = []
         queue = deque([root])
-        
         while queue:
             level_length = len(queue)
             
